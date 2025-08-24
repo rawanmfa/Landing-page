@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root{
+    font-family: "Zen Dots", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    background-color: black;
+    color: white;
+}
+
+.main-bg{
+    background-image: url('../src/assets/images/building3.png');
+}
+
+.footer-bg{
+    background-image: url('../src/assets/images/star-bg.jfif');
+}
+.galaxy-bg{
+    background-image: url('../src/assets/images/galaxy-night.jpg');
+}
+.fixed-bg{
+    background-image: url('../src/assets/images/asx11.jpg');
+    background-attachment: fixed;
+    z-index: 999;
+    background-size: contain;
+    background-repeat: round;
+}
